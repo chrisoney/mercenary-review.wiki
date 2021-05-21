@@ -19,7 +19,7 @@ Mercenary Review, a social media app, is a website for users to share their tabl
 ## 4. Comments
 * Logged in users can post comments on characters or other comments.
 * Logged in users can edit and delete their own comments.
-* All users can view a few comments on a selection of characters.
+* All users can view an example of a comment section
 
 ## 5. Images
 * Logged in users can add multiple images to characters or comments.
