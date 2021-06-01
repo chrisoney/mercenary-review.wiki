@@ -25,7 +25,7 @@ Mercenary Review, a social media app, is a website for users to share their tabl
 * Logged in users can add multiple images to characters or comments.
 * Logged in users can remove images from their characters or comments.
 
-## 7. Production README
+## 6. Production README
 * Brief explanation of what the app is and does.
 * How to start development environment
 * Technologies used
@@ -35,6 +35,6 @@ Mercenary Review, a social media app, is a website for users to share their tabl
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
 
-## 8. Bonus Features
+## 7. Bonus Features
 Users can be admins, who are able to add and delete systems, and delete comments or posts
 Users can subscribe to certain game systems
